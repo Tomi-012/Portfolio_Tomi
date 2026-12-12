@@ -76,7 +76,7 @@ export default {
           status: t('projects.dashboard_ecommerce.status'),
           tech: 'React, Next.JS, TypeScript, Tailwind CSS',
           github: 'https://github.com/Tomi-012',
-          demo: 'https://sumber-segar.com'
+          demo: 'https://sumbersegar.masrori.my.id'
         },
         {
           id: 9,
