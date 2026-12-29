@@ -134,6 +134,78 @@ export default {
         },
         {
           id: 15,
+          name: t('projects.website_3d_engine.name'),
+          imageUrl: '/img/website-3d-engine.png',
+          status: t('projects.website_3d_engine.status'),
+          tech: 'Three.js, Vite, JavaScript, WebGL, HTML, CSS',
+          github: 'https://github.com/Tomi-012/Website-3D-Engine-',
+          demo: 'https://website-3d-engine.vercel.app/'
+        },
+        {
+          id: 16,
+          name: t('projects.rorihack.name'),
+          imageUrl: '/img/rorihack.jpg',
+          status: t('projects.rorihack.status'),
+          tech: 'PHP, MySQL, JavaScript, CSS, DOKU Checkout, Cloudflare, Telegram Bot API',
+          github: 'https://github.com/Tomi-012',
+          demo: 'https://rorihack.biz.id/'
+        },
+        {
+          id: 17,
+          name: t('projects.fauzan_net_prabayar.name'),
+          imageUrl: '/img/fauzan-net-prabayar.png',
+          status: t('projects.fauzan_net_prabayar.status'),
+          tech: 'PHP, Tailwind CSS, JavaScript, MySQL, MikroTik API, Midtrans',
+          github: 'https://github.com/Tomi-012/Website-Prabayar-Fauzan-Net',
+          demo: 'https://prabayar.fzn.co.id'
+        },
+        {
+          id: 18,
+          name: t('projects.screen_translator_ext.name'),
+          imageUrl: '/img/screen-translator-extension.png',
+          status: t('projects.screen_translator_ext.status'),
+          tech: 'JavaScript, Chrome Extension MV3, HTML, CSS, Vision AI',
+          github: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic',
+          demo: 'null'
+        },
+        {
+          id: 19,
+          name: t('projects.screen_translator_mobile.name'),
+          imageUrl: '/img/screen-translator-mobile.png',
+          status: t('projects.screen_translator_mobile.status'),
+          tech: 'Kotlin, Jetpack Compose, Material 3, Android, Google ML Kit, Vision AI',
+          github: 'https://github.com/Tomi-012/Aplikasi-Translate-Teks-Manga-Komic',
+          demo: 'https://github.com/Tomi-012/Screen-Translator-Pro-Releases'
+        },
+        {
+          id: 20,
+          name: t('projects.clipforge_studio.name'),
+          imageUrl: '/img/clipforge-studio.png',
+          status: t('projects.clipforge_studio.status'),
+          tech: 'React, Vite, Tailwind CSS, Remotion, Python, FastAPI, FFmpeg, Whisper, Gemini AI',
+          github: 'https://github.com/Tomi-012/ClipForge-Studio',
+          demo: 'null'
+        },
+        {
+          id: 21,
+          name: t('projects.mmorpg_ascii.name'),
+          imageUrl: '/img/mmorpg-ascii.png',
+          status: t('projects.mmorpg_ascii.status'),
+          tech: 'React, TypeScript, Three.js, WebGL2, GLSL, Vite',
+          github: 'https://github.com/Tomi-012/MMORPG-ASCII',
+          demo: 'https://mmorpg-ascii.vercel.app/'
+        },
+        {
+          id: 22,
+          name: t('projects.raiden_ai_3d.name'),
+          imageUrl: '/img/raiden-ai-3d.png',
+          status: t('projects.raiden_ai_3d.status'),
+          tech: 'Three.js, three-vrm, Python, FastAPI, GPT-SoVITS, Faster-Whisper, SQLite',
+          github: 'https://github.com/Tomi-012/Raiden_Project_ai_3D',
+          demo: 'null'
+        },
+        {
+          id: 23,
           name: t('projects.traffic_rnn.name'),
           imageUrl: '/img/trafic-rnn_e-learning-unpam.png',
           status: t('projects.traffic_rnn.status'),
@@ -142,7 +214,7 @@ export default {
           demo: 'https://traffic-rnn.vercel.app/'
         },
         {
-          id: 16,
+          id: 24,
           name: t('projects.spk_calculator.name'),
           imageUrl: '/img/SPK Calculator.png',
           status: t('projects.spk_calculator.status'),
@@ -151,7 +223,7 @@ export default {
           demo: 'https://spk-calculator.vercel.app'
         },
         {
-          id: 17,
+          id: 25,
           name: t('projects.sawitmart.name'),
           imageUrl: '/img/sawitmart.png',
           status: t('projects.sawitmart.status'),
@@ -160,7 +232,7 @@ export default {
           demo: 'https://sawitmart.masrori.my.id/'
         },
         {
-          id: 18,
+          id: 26,
           name: t('projects.parfume_lux.name'),
           imageUrl: '/img/parfume_lux.png',
           status: t('projects.parfume_lux.status'),
@@ -169,7 +241,7 @@ export default {
           demo: 'https://parfume-lux.masrori.my.id/'
         },
         {
-          id: 19,
+          id: 27,
           name: t('projects.cipta_hospital.name'),
           imageUrl: 'https://masrori.my.id/fto_tmi/PT.Cipta%20Hospital.png',
           status: t('projects.cipta_hospital.status'),
@@ -178,7 +250,7 @@ export default {
           demo: 'https://web-rs-pt-cipta-hospital.vercel.app/'
         },
         {
-          id: 20,
+          id: 28,
           name: t('projects.motion_tabs.name'),
           imageUrl: '/img/Motion-tabs.png',
           status: t('projects.motion_tabs.status'),
@@ -187,7 +259,7 @@ export default {
           demo: 'https://motion-tabs-nav.vercel.app'
         },
         {
-          id: 21,
+          id: 29,
           name: t('projects.login_register.name'),
           imageUrl: '/img/login-register.png',
           status: t('projects.login_register.status'),

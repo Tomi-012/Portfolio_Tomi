@@ -110,6 +110,38 @@ const translations = {
             animeburn: {
                 name: 'AnimeBurn',
                 status: 'Anime streaming platform with complete features like bookmarking, watch history, and download mode.'
+            },
+            website_3d_engine: {
+                name: 'Bongkar Karisma (Web 3D Engine)',
+                status: 'Interactive 3D engine disassembly simulator for Honda Karisma 125–212 cc featuring animated components and bore-up recipes.'
+            },
+            rorihack: {
+                name: 'RoriHack',
+                status: 'Bilingual membership and subscription portal featuring automated DOKU Checkout payments, license management, Telegram alerts, and security controls.'
+            },
+            fauzan_net_prabayar: {
+                name: 'Fauzan Net Prabayar',
+                status: 'Prepaid ISP billing and operations platform integrating MikroTik PPPoE, Midtrans Snap, WhatsApp notifications, customer portal, and public catalog.'
+            },
+            screen_translator_ext: {
+                name: 'Screen Translator Pro (Chrome Extension)',
+                status: 'Chrome Manifest V3 extension for real-time manga & comic translation powered by 12+ BYOK Cloud Vision AI providers and a precision bubble overlay engine.'
+            },
+            screen_translator_mobile: {
+                name: 'Screen Translator Pro (Android)',
+                status: 'Native Android app (Kotlin & Jetpack Compose) for real-time manga and webtoon screen translation with a floating bubble overlay, hybrid BYOK AI, and offline ML Kit.'
+            },
+            clipforge_studio: {
+                name: 'ClipForge Studio',
+                status: 'Self-hosted AI auto video clipper transforming long YouTube/local videos into 9:16 Shorts and 16:9 highlights with Whisper, MediaPipe, FFmpeg, Remotion, and YouTube OAuth.'
+            },
+            mmorpg_ascii: {
+                name: 'KAGE & IRON (MMORPG ASCII)',
+                status: 'Open-world web Action MMORPG rendered via a real-time 3D-to-ASCII WebGL2/GLSL shader with planar water reflections, 3 classes, visual equipment, and 21 skills.'
+            },
+            raiden_ai_3d: {
+                name: 'Raiden · Percakapan 3D',
+                status: 'Local 3D AI companion with an interactive VRM avatar, Japanese GPT-SoVITS voice synthesis (Shogun & Makoto), Faster-Whisper mic input, lip-sync, and SQLite memory.'
             }
         }
     },
@@ -224,6 +256,38 @@ const translations = {
             animeburn: {
                 name: 'AnimeBurn',
                 status: 'Platform streaming anime dengan fitur lengkap seperti bookmark, riwayat tontonan, dan download mode.'
+            },
+            website_3d_engine: {
+                name: 'Bongkar Karisma (Web 3D Engine)',
+                status: 'Simulasi 3D interaktif bongkar pasang mesin & motor Honda Karisma 125–212 cc lengkap dengan animasi komponen dan resep bore-up.'
+            },
+            rorihack: {
+                name: 'RoriHack',
+                status: 'Portal membership dan langganan bilingual (ID/EN) dengan pembayaran otomatis DOKU Checkout, manajemen akses, notifikasi Telegram, dan keamanan berlapis.'
+            },
+            fauzan_net_prabayar: {
+                name: 'Fauzan Net Prabayar',
+                status: 'Sistem billing & operasional ISP prabayar terintegrasi MikroTik PPPoE, Midtrans Snap, notifikasi WhatsApp, client area pelanggan, dan katalog paket publik.'
+            },
+            screen_translator_ext: {
+                name: 'Screen Translator Pro (Chrome Extension)',
+                status: 'Ekstensi Chrome Manifest V3 penerjemah manga & komik real-time dengan 12+ provider Cloud Vision AI (BYOK) dan mesin overlay bubble presisi.'
+            },
+            screen_translator_mobile: {
+                name: 'Screen Translator Pro (Android)',
+                status: 'Aplikasi Android native (Kotlin & Jetpack Compose) penerjemah layar manga dan webtoon real-time dengan Floating Bubble Overlay, Hybrid BYOK AI, dan ML Kit offline.'
+            },
+            clipforge_studio: {
+                name: 'ClipForge Studio',
+                status: 'Aplikasi web AI Auto Video Clipper self-hosted yang mengubah video YouTube/lokal menjadi klip Shorts 9:16 & Highlight 16:9 dengan Whisper, MediaPipe, FFmpeg, Remotion, dan YouTube OAuth.'
+            },
+            mmorpg_ascii: {
+                name: 'KAGE & IRON (MMORPG ASCII)',
+                status: 'Game web Action MMORPG open-world dengan shader 3D-to-ASCII real-time (WebGL2/GLSL), refleksi air planar, 3 kelas, sistem equipment visual, dan 21 skill.'
+            },
+            raiden_ai_3d: {
+                name: 'Raiden · Percakapan 3D',
+                status: 'AI Companion 3D lokal dengan avatar VRM interaktif, suara Jepang GPT-SoVITS (Shogun & Makoto), input mikrofon Faster-Whisper, lip-sync, dan memori SQLite.'
             }
         }
     },
@@ -338,6 +402,38 @@ const translations = {
             animeburn: {
                 name: 'AnimeBurn',
                 status: 'ブックマーク、視聴履歴、ダウンロードモードなどの完全な機能を備えたアニメストリーミングプラットフォーム。'
+            },
+            website_3d_engine: {
+                name: 'Bongkar Karisma (Web 3D Engine)',
+                status: 'Honda Karisma 125〜212ccエンジンを部品ごとに分解・確認できるインタラクティブな3Dシミュレーター。ボアアップレシピも収録。'
+            },
+            rorihack: {
+                name: 'RoriHack',
+                status: 'DOKU Checkout自動決済、ライセンス管理、Telegram通知、多層セキュリティを備えたバイリンガル（ID/EN）会員・サブスクリプションポータル。'
+            },
+            fauzan_net_prabayar: {
+                name: 'Fauzan Net Prabayar',
+                status: 'MikroTik PPPoE、Midtrans Snap決済、WhatsApp通知、顧客ポータル、公開プランカタログを統合したプリペイドISP課金・運用プラットフォーム。'
+            },
+            screen_translator_ext: {
+                name: 'Screen Translator Pro (Chrome拡張機能)',
+                status: '12以上のBYOKクラウドVision AIと精密バブルオーバーレイエンジンを搭載した、リアルタイム漫画・コミック翻訳Chrome拡張機能（Manifest V3）。'
+            },
+            screen_translator_mobile: {
+                name: 'Screen Translator Pro (Android)',
+                status: 'フローティングバブル、ハイブリッドBYOK AI、オフラインML Kitによるリアルタイム漫画・ウェブトゥーン画面翻訳ネイティブAndroidアプリ（Kotlin / Jetpack Compose）。'
+            },
+            clipforge_studio: {
+                name: 'ClipForge Studio',
+                status: 'Whisper、MediaPipe、FFmpeg、Remotion、YouTube OAuthを活用し、長尺動画を9:16ショート動画や16:9ハイライトに自動編集するセルフホスト型AIクリッパー。'
+            },
+            mmorpg_ascii: {
+                name: 'KAGE & IRON (MMORPG ASCII)',
+                status: 'WebGL2/GLSLのリアルタイム3D-to-ASCIIシェーダー、平面水面反射、3クラス、装備システム、21スキルを備えたオープンワールドWebアクションMMORPG。'
+            },
+            raiden_ai_3d: {
+                name: 'Raiden · 3D AIコンパニオン',
+                status: 'インタラクティブなVRMアバター、GPT-SoVITS日本語音声合成（将軍＆眞）、Faster-Whisper音声入力、リップシンク、SQLite記憶機能を備えたローカル3D AIコンパニオン。'
             }
         }
     }
