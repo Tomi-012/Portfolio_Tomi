@@ -166,7 +166,7 @@ export default {
           status: t('projects.screen_translator_ext.status'),
           tech: 'JavaScript, Chrome Extension MV3, HTML, CSS, Vision AI',
           github: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic',
-          demo: 'null'
+          demo: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic'
         },
         {
           id: 19,
