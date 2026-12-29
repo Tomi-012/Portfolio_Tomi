@@ -166,7 +166,7 @@ export default {
           status: t('projects.screen_translator_ext.status'),
           tech: 'JavaScript, Chrome Extension MV3, HTML, CSS, Vision AI',
           github: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic',
-          demo: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic'
+          demo: 'null'
         },
         {
           id: 19,
@@ -174,8 +174,8 @@ export default {
           imageUrl: '/img/screen-translator-mobile.png',
           status: t('projects.screen_translator_mobile.status'),
           tech: 'Kotlin, Jetpack Compose, Material 3, Android, Google ML Kit, Vision AI',
-          github: 'https://github.com/Tomi-012/Aplikasi-Translate-Teks-Manga-Komic',
-          demo: 'https://github.com/Tomi-012/Screen-Translator-Pro-Releases'
+          github: 'https://github.com/Tomi-012/Screen-Translator-Pro-Releases',
+          demo: 'null'
         },
         {
           id: 20,
