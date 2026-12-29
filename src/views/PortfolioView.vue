@@ -117,7 +117,7 @@ export default {
         {
           id: 13,
           name: t('projects.mangaburn.name'),
-          imageUrl: '/img/Homepage Website Mangaburn.png',
+          imageUrl: '/img/mangaburn-homepage-v2.png',
           status: t('projects.mangaburn.status'),
           tech: 'Next.js, React, TypeScript, Tailwind CSS, Prisma, MySQL, NextAuth.js',
           github: 'https://github.com/Tomi-012',
