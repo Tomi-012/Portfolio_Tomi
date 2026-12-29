@@ -157,7 +157,7 @@ export default {
           status: t('projects.fauzan_net_prabayar.status'),
           tech: 'PHP, Tailwind CSS, JavaScript, MySQL, MikroTik API, Midtrans',
           github: 'https://github.com/Tomi-012/Website-Prabayar-Fauzan-Net',
-          demo: 'https://prabayar.fzn.co.id'
+          demo: 'null'
         },
         {
           id: 18,
