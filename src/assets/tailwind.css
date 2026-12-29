@@ -1,8 +1,18 @@
-@tailwind base;
+@import "tailwindcss";
 
-@tailwind components;
+@theme {
+  --color-yellow-crayola: hsl(45, 100%, 72%);
+}
 
-@tailwind utilities;
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
 
 ::selection {
   background-color: #fcd34d;

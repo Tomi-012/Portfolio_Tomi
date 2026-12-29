@@ -9,7 +9,7 @@
       </button>
     </div>
 
-    <div v-if="isOpen" class="origin-top-right absolute right-0 mt-2 w-32 rounded-md shadow-lg bg-[#1e1e1f] ring-1 ring-black ring-opacity-5 z-[100]">
+    <div v-if="isOpen" class="origin-top-right absolute right-0 mt-2 w-32 rounded-md shadow-lg bg-[#1e1e1f] ring-1 ring-black/5 z-[100]">
       <div class="py-1" role="menu" aria-orientation="vertical" aria-labelledby="options-menu">
         <button @click="changeLocale('id')" class="block w-full text-left px-4 py-2 text-sm text-gray-300 hover:bg-[#282828] hover:text-white transition-colors" role="menuitem">🇮🇩 Indonesia</button>
         <button @click="changeLocale('en')" class="block w-full text-left px-4 py-2 text-sm text-gray-300 hover:bg-[#282828] hover:text-white transition-colors" role="menuitem">🇺🇸 English</button>
