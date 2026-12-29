@@ -140,7 +140,7 @@ const translations = {
                 status: 'Open-world web Action MMORPG rendered via a real-time 3D-to-ASCII WebGL2/GLSL shader with planar water reflections, 3 classes, visual equipment, and 21 skills.'
             },
             raiden_ai_3d: {
-                name: 'Raiden · Percakapan 3D',
+                name: 'Raiden 3D AI Companion',
                 status: 'Local 3D AI companion with an interactive VRM avatar, Japanese GPT-SoVITS voice synthesis (Shogun & Makoto), Faster-Whisper mic input, lip-sync, and SQLite memory.'
             }
         }
@@ -286,7 +286,7 @@ const translations = {
                 status: 'Game web Action MMORPG open-world dengan shader 3D-to-ASCII real-time (WebGL2/GLSL), refleksi air planar, 3 kelas, sistem equipment visual, dan 21 skill.'
             },
             raiden_ai_3d: {
-                name: 'Raiden · Percakapan 3D',
+                name: 'Raiden 3D AI Companion',
                 status: 'AI Companion 3D lokal dengan avatar VRM interaktif, suara Jepang GPT-SoVITS (Shogun & Makoto), input mikrofon Faster-Whisper, lip-sync, dan memori SQLite.'
             }
         }
@@ -432,7 +432,7 @@ const translations = {
                 status: 'WebGL2/GLSLのリアルタイム3D-to-ASCIIシェーダー、平面水面反射、3クラス、装備システム、21スキルを備えたオープンワールドWebアクションMMORPG。'
             },
             raiden_ai_3d: {
-                name: 'Raiden · 3D AIコンパニオン',
+                name: 'Raiden 3D AIコンパニオン',
                 status: 'インタラクティブなVRMアバター、GPT-SoVITS日本語音声合成（将軍＆眞）、Faster-Whisper音声入力、リップシンク、SQLite記憶機能を備えたローカル3D AIコンパニオン。'
             }
         }
